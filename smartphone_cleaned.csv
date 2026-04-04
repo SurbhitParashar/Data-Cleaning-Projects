@@ -68,7 +68,7 @@ vivo,Vivo S16 Pro,35499,86.0,True,True,False,Dimensity 8200,dimensity,Octa Core,
 oneplus,OnePlus 10 Pro 5G,60999,89.0,True,True,False,Snapdragon  8 Gen1,snapdragon,Octa Core,3,8.0,128.0,5000,80,6.7, 1440 x 3216 ,120,3,1,android,50,32,0
 xiaomi,Xiaomi Redmi Note 12 Pro Plus (12GB RAM + 256GB),32999,87.0,True,False,True,Dimensity 1080,dimensity,Octa Core,2.6,12.0,256.0,4980,120,6.67, 1080 x 2400 ,120,3,1,android,200,16,0
 samsung,Samsung Galaxy F23 5G,15999,78.0,True,True,False,Snapdragon  750G,snapdragon,Octa Core,2.2,4.0,128.0,5000,25,6.6, 1080 x 2408 ,120,3,1,android,50,8,1 TB
-oppo,Oppo Find N Fold,99990,,True,True,False,Snapdragon  8+ Gen1,snapdragon,Octa Core,3.2,8.0,256.0,5000,67,7.1, 1792 x 1920 ,120,2,Missing,Memory card not supported,50,,0
+oppo,Oppo Find N Fold,99990,,True,True,False,Snapdragon  8+ Gen1,snapdragon,Octa Core,3.2,8.0,256.0,5000,67,7.1, 1792 x 1920 ,120,2,0,Memory card not supported,50,0,0
 oppo,OPPO A17K,9499,62.0,False,False,False,Helio G35,helio,Octa Core,2.3,3.0,64.0,5000,-1,6.56, 720 x 1612 ,60,1,1,android,8,5,1 TB
 vivo,Vivo V23 5G (12GB RAM + 256GB),27994,86.0,True,False,False,Dimensity  920 5G,dimensity,Octa Core,2.5,12.0,256.0,4200,44,6.44, 1080 x 2400 ,90,3,2,android,64,50,Not Specified
 iqoo,iQOO Z6 Lite 5G,13989,75.0,True,False,False,Snapdragon  4 Gen 1,snapdragon,Octa Core,2,4.0,64.0,5000,18,6.58, 1080 x 2408 ,120,2,1,android,50,8,1 TB
@@ -92,7 +92,7 @@ samsung,Samsung Galaxy A73 5G,41999,,True,True,False,Snapdragon 778G,snapdragon,
 vivo,Vivo Y21 2021,13489,69.0,False,False,False,Helio P35,helio,Octa Core,2.3,4.0,64.0,5000,18,6.51, 720 x 1600 ,60,2,1,android,13,8,1 TB
 oneplus,OnePlus Ace Racing Edition 5G,22990,83.0,True,True,False,Dimensity 8100 Max,dimensity,Octa Core,2.85,8.0,128.0,5000,0,6.59, 1080 x 2412 ,120,3,1,android,64,16,0
 motorola,Motorola Moto G62 (8GB RAM + 128GB),16499,84.0,True,False,False,Snapdragon  695,snapdragon,Octa Core,2.2,8.0,128.0,5000,0,6.55, 1080 x 2400 ,120,3,1,android,50,16,1 TB
-vivo,Vivo X90 Pro Plus 5G,73999,,True,True,True,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,12.0,256.0,4700,80,6.78, 1440 x 3200 ,120,4,1,android,50.3,32,0
+vivo,Vivo X90 Pro Plus 5G,73999,,True,True,True,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,12.0,256.0,4700,80,6.78, 1440 x 3200 ,120,4,1,android,50,32,0
 realme,Realme C33 (4GB RAM + 64GB),9999,67.0,False,False,False,Unisoc T612,unisoc,Octa Core,1.8,4.0,64.0,5000,-1,6.5, 720 x 1600 ,60,2,1,android,50,5,1 TB
 realme,Realme 9i,12499,75.0,False,False,False,Snapdragon  680,snapdragon,Octa Core,2.4,4.0,64.0,5000,33,6.6, 1080 x 2412 ,90,3,1,android,50,16,1 TB
 oppo,OPPO A17,12499,72.0,False,False,False,Helio G35,helio,Octa Core,2.3,4.0,64.0,5000,0,6.56, 720 x 1612 ,60,2,1,android,50,5,1 TB
@@ -104,13 +104,13 @@ xiaomi,Xiaomi Redmi Note 11 Pro Max 5G,19999,83.0,True,False,True,Snapdragon 778
 motorola,Motorola Moto S30 Pro,23990,83.0,True,False,False,Snapdragon 888+,snapdragon,Octa Core,2.9,8.0,128.0,4400,68,6.55, 1080 x 2460 ,144,3,1,android,50,32,0
 realme,Realme 10s,12999,80.0,True,False,False,Dimensity 810 5G,dimensity,Octa Core,2.4,8.0,128.0,5000,33,6.6, 1080 x 2408 ,90,2,1,android,50,8,1 TB
 oppo,OPPO F19 Pro Plus 5G,19990,82.0,True,False,False,Dimensity 800U ,dimensity,Octa Core,2.4,8.0,128.0,4310,50,6.43, 1080 x 2400 ,60,4,1,android,48,16,256 GB
-xiaomi,Xiaomi 13 Pro 5G,58990,,True,True,True,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,8.0,128.0,4820,120,6.73, 1440 x 3200 ,120,3,1,android,50.3,32,0
+xiaomi,Xiaomi 13 Pro 5G,58990,,True,True,True,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,8.0,128.0,4820,120,6.73, 1440 x 3200 ,120,3,1,android,50,32,0
 vivo,Vivo V27 Pro,43999,87.0,True,False,False,Dimensity 9000 Plus,dimensity,Octa Core,3.2,12.0,256.0,5000,120,6.73, 1080 x 2400 ,144,3,1,android,108,32,0
 samsung,Samsung Galaxy S22 5G,49999,86.0,True,True,False,Snapdragon  8 Gen1,snapdragon,Octa Core,3,8.0,128.0,3700,25,6.1, 1080 x 2340 ,120,3,1,android,50,10,0
 vivo,Vivo T1 44W (6GB RAM + 128GB),15999,79.0,False,False,False,Snapdragon 680,snapdragon,Octa Core,2.4,6.0,128.0,5000,44,6.44, 1080 x 2408 ,60,3,1,android,50,16,1 TB
 oneplus,OnePlus 10R 5G (12GB RAM + 256GB),36999,87.0,True,True,False,Dimensity 8100 Max,dimensity,Octa Core,2.85,12.0,256.0,5000,80,6.7, 1080 x 2412 ,120,3,1,android,50,16,0
 tecno,Tecno Phantom X2,39999,85.0,True,True,False,Dimensity 9000,dimensity,Octa Core,3.05,8.0,256.0,5160,45,6.8, 1080 x 2400 ,120,3,1,android,64,32,0
-apple,Apple iPhone 12,51999,74.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,64.0,6.1,0,12,,60,1,Missing,ios,iOS,,0
+apple,Apple iPhone 12,51999,74.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,64.0,6,0,12,,60,1,0,ios,12,0,0
 xiaomi,Xiaomi Redmi K50i 5G,22999,82.0,True,False,True,Dimensity  8100,dimensity,Octa Core,2.85,6.0,128.0,5080,67,6.6, 1080 x 2460 ,144,3,1,android,64,16,0
 samsung,Samsung Galaxy A53 5G,31999,87.0,True,True,False,Exynos 1280,exynos,Octa Core,2.4,6.0,128.0,5000,25,6.5, 1080 x 2400 ,120,4,1,android,64,32,1 TB
 xiaomi,Xiaomi Redmi A1,6171,,False,False,False,Helio A22,helio,Quad Core,2,2.0,32.0,5000,10,6.52, 720 x 1600 ,60,2,1,android,8,5,512 GB
@@ -121,14 +121,14 @@ tesla,Tesla Pi Phone,69999,83.0,True,True,False,,,Octa Core,,16.0,512.0,5000,120
 samsung,Samsung Galaxy S23,70990,88.0,True,True,False,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,8.0,128.0,3900,25,6.1, 1080 x 2340 ,120,3,1,android,50,12,0
 motorola,Motorola Edge 30 Pro 5G,34999,89.0,True,True,False,Snapdragon 8 Gen1,snapdragon,Octa Core,3,8.0,128.0,4800,68,6.7, 1080 x 2400 ,144,3,1,android,50,60,0
 oneplus,OnePlus Nord 2T (12GB RAM + 256GB),33900,85.0,True,True,False,Dimensity  1300,dimensity,Octa Core,3,12.0,256.0,4500,80,6.43, 1080 x 2400 ,90,3,1,android,50,32,0
-google,Google Pixel 6A,29999,71.0,True,True,False,Google  Tensor,google,Octa Core,,6.0,128.0,4410,0,6.14, 1080 x 2400 ,60,2,1,android,12.2,8,0
+google,Google Pixel 6A,29999,71.0,True,True,False,Google  Tensor,google,Octa Core,,6.0,128.0,4410,0,6.14, 1080 x 2400 ,60,2,1,android,12,8,0
 infinix,Infinix Note 12 Pro 5G,18999,84.0,True,False,False,Dimensity 810 5G,dimensity,Octa Core,2.4,8.0,128.0,5000,33,6.7, 1080 x 2400 ,60,3,1,android,108,16,2 TB
 samsung,Samsung Galaxy M33 5G (8GB RAM + 128GB),19499,84.0,True,True,False,Exynos  1280,exynos,Octa Core,2.4,8.0,128.0,6000,25,6.6, 1080 x 2400 ,120,4,1,android,50,8,1 TB
 vivo,Vivo V23 5G,24994,83.0,True,False,False,Dimensity  920 5G,dimensity,Octa Core,2.5,8.0,128.0,4200,44,6.44, 1080 x 2400 ,90,3,2,android,64,50,0
 motorola,Motorola Moto G42,10999,78.0,False,True,False,Snapdragon 680,snapdragon,Octa Core,2.4,4.0,64.0,5000,20,6.47, 1080 x 2400 ,60,3,1,android,50,16,1 TB
 oneplus,OnePlus Nord CE 2 Lite 5G (8GB RAM + 256GB),24999,85.0,True,False,False,Snapdragon 695,snapdragon,Octa Core,2.2,8.0,256.0,5000,33,6.59, 1080 x 2412 ,120,3,1,android,64,16,1 TB
 samsung,Samsung Galaxy A33 5G,25999,82.0,True,True,False,Exynos  1280,exynos,Octa Core,2.4,6.0,128.0,5000,25,6.4, 1080 x 2400 ,90,4,1,android,48,13,1 TB
-google,Google Pixel 7A,34990,69.0,True,True,False,Google  Tensor,google,Octa Core,,6.0,128.0,4410,0,6.1, 1080 x 2400 ,90,2,1,android,12.2,8,0
+google,Google Pixel 7A,34990,69.0,True,True,False,Google  Tensor,google,Octa Core,,6.0,128.0,4410,0,6.1, 1080 x 2400 ,90,2,1,android,12,8,0
 xiaomi,Xiaomi Redmi 11 Prime 5G,13466,74.0,True,False,True,Dimensity 700 5G,dimensity,Octa Core,2.2,4.0,64.0,5000,18,6.58, 1080 x 2408 ,90,2,1,android,50,5,512 GB
 xiaomi,Xiaomi Redmi Note 10 Lite,9999,76.0,False,False,True,Snapdragon 720G,snapdragon,Octa Core,2.3,4.0,64.0,5020,18,6.67, 1080 x 2400 ,60,4,1,android,48,16,512 GB
 motorola,Motorola Moto E40,7999,71.0,False,False,False,Tiger T700,tiger,Octa Core,1.8,4.0,64.0,5000,-1,6.5, 720 x 1600 ,90,3,1,android,48,8,1 TB
@@ -148,7 +148,7 @@ samsung,Samsung Galaxy F04,8499,68.0,False,False,False,Helio P35,helio,Octa Core
 iqoo,iQOO 7,24990,83.0,True,True,False,Snapdragon 870,snapdragon,Octa Core,3.2,8.0,128.0,4400,66,6.62, 1080 x 2400 ,120,3,1,android,48,16,0
 samsung,Samsung Galaxy M34 5G,16999,84.0,True,True,False,Exynos 1200,exynos,Octa Core,2.4,6.0,128.0,6000,25,6.5, 1080 x 2400 ,120,4,1,android,64,32,Memory Card (Hybrid)
 xiaomi,Xiaomi Redmi 10,9589,71.0,False,False,False,Snapdragon 680,snapdragon,Octa Core,2.4,4.0,64.0,6000,18,6.7, 720 x 1600 ,60,2,1,android,50,5,512 GB
-apple,Apple iPhone 12 Mini,40999,74.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,64.0,5.4,-1,12,,60,1,Missing,ios,iOS,,0
+apple,Apple iPhone 12 Mini,40999,74.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,64.0,5,-1,12,,60,1,0,ios,12,0,0
 xiaomi,Xiaomi Redmi Note 12 (6GB RAM + 128GB),19988,79.0,True,False,True,Snapdragon 4 Gen 1,snapdragon,Octa Core,2,6.0,128.0,5000,33,6.67, 1080 x 2400 ,120,3,1,android,48,13,1 TB
 motorola,Motorola Moto G52,11999,75.0,False,True,False,Snapdragon 680,snapdragon,Octa Core,2.4,4.0,64.0,5000,33,6.6, 2460 x 1080 ,90,3,1,android,50,16,Memory Card (Hybrid)
 apple,Apple iPhone 15 Pro Max,142990,79.0,True,True,False,Bionic  A16,bionic,,,8.0,256.0,4352,25,6.68, 1284 x 2778 ,120,3,1,ios,50,12,0
@@ -214,7 +214,7 @@ realme,Realme 9 5G (6GB RAM + 128GB),15499,79.0,True,False,False,Dimensity  810 
 realme,Realme 9 Pro 5G,18999,80.0,True,False,False,Snapdragon  695,snapdragon,Octa Core,2.2,6.0,128.0,5000,33,6.6, 1080 x 2412 ,120,3,1,android,64,16,256 GB
 lava,Lava Blaze 5G,10999,73.0,True,False,False,Dimensity 700 5G,dimensity,Octa Core,2.2,4.0,128.0,5000,-1,6.5, 1600 x 720 ,90,3,1,android,50,8,1 TB
 honor,Honor X9a,27999,81.0,True,True,True,Snapdragon 695,snapdragon,Octa Core,2.2,8.0,256.0,5100,40,6.67, 1080 x 2400 ,120,3,1,android,64,16,0
-google,Google Pixel 7 Pro 5G,81999,,True,True,False,Google  Tensor G2,google,Octa Core,2.85,12.0,128.0,5000,30,6.7, 1440 x 3120 ,120,3,1,android,50,10.8,0
+google,Google Pixel 7 Pro 5G,81999,,True,True,False,Google  Tensor G2,google,Octa Core,2.85,12.0,128.0,5000,30,6.7, 1440 x 3120 ,120,3,1,android,50,11,0
 tecno,Tecno Pova 3,9999,74.0,False,False,False,Helio G88,helio,Octa Core,2,4.0,64.0,7000,33,6.95, 1080 x 2460 ,90,3,1,android,50,8,256 GB
 vivo,Vivo V23 Pro 5G,31994,85.0,True,False,False,Dimensity 1200,dimensity,Octa Core,3,8.0,128.0,4300,44,6.56, 1080 x 2376 ,90,3,2,android,108,50,0
 samsung,Samsung Galaxy A04e,9299,65.0,False,False,False,Helio P35,helio,Octa Core,2.3,3.0,32.0,5000,-1,6.5, 720 x 1600 ,60,2,1,android,13,5,1 TB
@@ -242,7 +242,7 @@ xiaomi,Xiaomi Redmi Note 12 Explorer,24999,89.0,True,True,True,Dimensity 1080,di
 oppo,OPPO A57 4G (4GB RAM + 64 GB),13969,69.0,False,False,False,Helio G35,helio,Octa Core,2.3,4.0,64.0,5000,33,6.56, 720 x 1612 ,60,2,1,android,13,8,Not Specified
 samsung,Samsung Galaxy A75 5G,44999,83.0,True,True,False,Snapdragon 778G+,snapdragon,Octa Core,,8.0,128.0,5000,67,6.7, 1080 x 2412 ,120,4,1,android,108,32,1 TB
 vivo,Vivo T1 Pro 5G (8GB RAM + 128GB),24999,84.0,True,False,False,Snapdragon 778G,snapdragon,Octa Core,2.4,8.0,128.0,4700,66,6.44, 1080 x 2404 ,90,3,1,android,64,16,1 TB
-google,Google Pixel 7 5G,53100,86.0,True,True,False,Google Tensor G2,google,Octa Core,2.85,8.0,128.0,4355,30,6.3, 1080 x 2400 ,90,2,1,android,50,10.8,0
+google,Google Pixel 7 5G,53100,86.0,True,True,False,Google Tensor G2,google,Octa Core,2.85,8.0,128.0,4355,30,6.3, 1080 x 2400 ,90,2,1,android,50,11,0
 xiaomi,Xiaomi Redmi Note 11T 5G (6GB RAM + 128GB),16999,81.0,True,False,True,Dimensity  810 5G,dimensity,Octa Core,2.4,6.0,128.0,5000,33,6.6, 1080 x 2400 ,90,2,1,android,50,16,1 TB
 oppo,OPPO F21s Pro 4G,21899,82.0,False,False,False,Snapdragon  680,snapdragon,Octa Core,2.4,8.0,128.0,4500,33,6.43, 1080 x 2400 ,90,3,1,android,64,32,512 GB
 apple,Apple iPhone 14 (256GB),75999,82.0,True,True,False,Bionic A15,bionic,Hexa Core,3.22,6.0,256.0,3279,0,6.1, 1170 x 2532 ,60,2,1,ios,12,12,0
@@ -269,7 +269,7 @@ oneplus,OnePlus Ace 2,34999,84.0,True,True,False,Snapdragon 8+ Gen1,snapdragon,O
 redmi,Redmi Note 11 Pro 2023,18999,81.0,False,False,True,Snapdragon 712,snapdragon,Octa Core,2.3,6.0,128.0,5000,67,6.67, 1080 x 2400 ,120,4,1,android,108,16,1 TB
 nothing,Nothing Phone 2,39990,88.0,True,True,False,Snapdragon 8+ Gen1,snapdragon,Octa Core,3.2,8.0,128.0,4700,66,6.67, 1080 x 2400 ,120,3,1,android,50,32,0
 samsung,Samsung Galaxy A32 (8GB RAM + 128GB),16499,82.0,False,False,False,Helio G80,helio,Octa Core,2,8.0,128.0,5000,15,6.4, 1080 x 2400 ,90,4,1,android,64,20,1 TB
-google,Google Pixel 6 Pro,54300,89.0,True,True,False,Google  Tensor,google,Octa Core,2.8,12.0,128.0,5003,30,6.71, 1440 x 3120 ,120,3,1,android,50,11.1,0
+google,Google Pixel 6 Pro,54300,89.0,True,True,False,Google  Tensor,google,Octa Core,2.8,12.0,128.0,5003,30,6.71, 1440 x 3120 ,120,3,1,android,50,11,0
 infinix,Infinix Note 12i (2022),9999,73.0,False,False,False,Helio G85,helio,Octa Core,2,4.0,64.0,5000,33,6.7, 1080 x 2400 ,60,3,1,android,50,8,512 GB
 xiaomi,Xiaomi Redmi 11 Prime 5G (6GB RAM + 128GB),15990,77.0,True,False,True,Dimensity 700 5G,dimensity,Octa Core,2.2,6.0,128.0,5000,18,6.58, 1080 x 2408 ,90,2,1,android,50,5,512 GB
 xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G (8GB RAM + 128GB),22700,86.0,True,False,True,Snapdragon  695,snapdragon,Octa Core,2.2,8.0,128.0,5000,67,6.67, 1080 x 2400 ,120,3,1,android,108,16,1 TB
@@ -304,7 +304,7 @@ motorola,Motorola Moto G51 5G,12999,77.0,True,True,False,Snapdragon  480+,snapdr
 xiaomi,Xiaomi Redmi 10 (6GB RAM + 128GB),11999,75.0,False,False,False,Snapdragon 680,snapdragon,Octa Core,2.4,6.0,128.0,6000,18,6.7, 720 x 1600 ,60,2,1,android,50,5,512 GB
 xiaomi,Xiaomi Mi 11 Lite NE 5G,21890,83.0,True,True,True,Snapdragon  778G ,snapdragon,Octa Core,2.4,6.0,128.0,4250,33,6.55, 1080 x 2400 ,90,3,1,android,64,20,Memory Card (Hybrid)
 samsung,Samsung Galaxy Z Flip 3,69999,84.0,True,True,False,Snapdragon 888,snapdragon,Octa Core,2.84,8.0,128.0,3300,15,6.7, 1080 x 2640 ,120,2,1,Memory card not supported,12,10,0
-apple,Apple iPhone 12 (128GB),55999,75.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,128.0,6.1,0,12,,60,1,Missing,ios,iOS,,0
+apple,Apple iPhone 12 (128GB),55999,75.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,128.0,6,0,12,,60,1,0,ios,12,0,0
 oneplus,OnePlus 10T (16GB RAM + 256GB),55999,87.0,True,True,False,Snapdragon 8+ Gen1,snapdragon,Octa Core,3.2,16.0,256.0,4800,150,6.7, 1080 x 2412 ,120,3,1,android,50,16,0
 samsung,Samsung Galaxy A13 (4GB RAM + 128GB),14999,75.0,False,False,False,,,Octa Core,2,4.0,128.0,5000,25,6.6, 1080 x 2408 ,60,4,1,android,50,8,1 TB
 oppo,OPPO Reno7 5G,25994,85.0,True,True,False,Dimensity 900,dimensity,Octa Core,2,8.0,256.0,4500,65,6.43, 1080 x 2400 ,90,3,1,android,64,32,1 TB
@@ -345,7 +345,7 @@ poco,POCO M4 Pro 4G (6GB RAM + 128GB),12999,79.0,False,False,True,Helio G96,heli
 oneplus,OnePlus Nord N20 5G,20990,81.0,True,True,False,Snapdragon 695,snapdragon,Octa Core,2.2,6.0,128.0,4500,33,6.43, 1080 x 2400 ,60,3,1,android,64,16,Not Specified
 apple,Apple iPhone 13 (256GB),72999,79.0,True,True,False,Bionic A15,bionic,Hexa Core,3.22,4.0,256.0,3240,0,6.1, 1170 x 2532 ,60,2,1,ios,12,12,0
 oppo,Oppo Find X6 Pro,77990,,True,True,False,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,12.0,256.0,4700,120,6.78, 1080 x 2400 ,120,3,1,android,50,32,0
-vivo,Vivo X90 Pro 5G,56999,,True,True,True,Dimensity 9200,dimensity,Octa Core,3.05,8.0,256.0,4870,120,6.78, 1260 x 2800 ,120,3,1,android,50.3,32,0
+vivo,Vivo X90 Pro 5G,56999,,True,True,True,Dimensity 9200,dimensity,Octa Core,3.05,8.0,256.0,4870,120,6.78, 1260 x 2800 ,120,3,1,android,50,32,0
 motorola,Motorola Moto G53,21999,79.0,True,True,False,Snapdragon 480+,snapdragon,Octa Core,2.2,4.0,128.0,5000,10,6.5, 720 x 1600 ,120,2,1,android,50,16,1 TB
 motorola,Motorola Moto G22,9499,75.0,False,False,False,Helio  G37,helio,Octa Core,2.3,4.0,64.0,5000,20,6.53, 720 x 1600 ,90,4,1,android,50,16,1 TB
 xiaomi,Xiaomi Redmi 9i Sport,7499,66.0,False,False,False,Helio G25,helio,Octa Core,2,4.0,64.0,5000,10,6.53, 720 x 1600 ,60,1,1,android,13,5,512 GB
@@ -360,7 +360,7 @@ poco,Poco F4 (12GB RAM + 256GB),29999,86.0,True,True,False,Snapdragon  870,snapd
 realme,Realme 9 4G (8GB RAM + 128GB),15999,84.0,False,False,False,Snapdragon 680,snapdragon,Octa Core,2.4,8.0,128.0,5000,33,6.4, 1080 x 2400 ,90,3,1,android,108,16,256 GB
 xiaomi,Xiaomi 12T Pro 5G,59990,89.0,True,True,True,Snapdragon  8+ Gen1,snapdragon,Octa Core,3.2,8.0,128.0,5000,120,6.67, 1220 x 2712 ,120,3,1,android,200,20,0
 iqoo,iQOO 9 5G,34990,84.0,True,False,False,Snapdragon  888+,snapdragon,Octa Core,2.9,8.0,128.0,4350,120,6.56, 1080 x 2376 ,120,3,1,android,48,16,0
-apple,Apple iPhone 12 Mini (128GB),45999,75.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,128.0,5.4,-1,12,,60,1,Missing,ios,iOS,,0
+apple,Apple iPhone 12 Mini (128GB),45999,75.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,128.0,5,-1,12,,60,1,0,ios,12,0,0
 samsung,Samsung Galaxy S24 Ultra,119990,85.0,True,False,False,Snapdragon 8+ Gen 2,snapdragon,Octa Core,,12.0,256.0,5100,45,6.83, 1200 x 2860 ,144,4,1,android,200,60,0
 oppo,OPPO Find N Flip,89990,88.0,True,True,False,Dimensity 9000,dimensity,Octa Core,3.05,8.0,128.0,4300,44,6.8, 1200 x 2400 ,120,2,1,Memory card not supported,50,32,0
 oneplus,OnePlus 10T (12GB RAM + 256GB),50999,87.0,True,True,False,Snapdragon 8+ Gen1,snapdragon,Octa Core,3.2,12.0,256.0,4800,150,6.7, 1080 x 2412 ,120,3,1,android,50,16,0
@@ -426,7 +426,7 @@ oppo,OPPO A55 4G (6GB RAM + 128GB),14700,76.0,False,False,False,Helio G35,helio,
 xiaomi,Xiaomi Mi 11T Pro 5G,34990,86.0,True,True,True,Snapdragon  888 ,snapdragon,Octa Core,2.84,8.0,128.0,5000,120,6.67, 1080 x 2400 ,120,3,1,android,108,16,0
 nokia,Nokia X50 5G,34999,76.0,True,False,False,Snapdragon 775,snapdragon,,,6.0,64.0,6000,33,6.81, 1080 x 2400 ,60,4,1,android,108,32,Not Specified
 xiaomi,Xiaomi Redmi Note 10,13990,75.0,False,False,True,Snapdragon 678,snapdragon,Octa Core,2.2,4.0,64.0,5000,33,6.43, 1080 x 2400 ,60,4,1,android,48,13,512 GB
-vertu,Vertu Signature Touch,650000,62.0,False,True,False,Snapdragon 801,snapdragon,Octa Core,1.5,2.0,64.0,2275,-1,4.7, 1080 x 1920 ,60,1,1,android,13,2.1,0
+vertu,Vertu Signature Touch,650000,62.0,False,True,False,Snapdragon 801,snapdragon,Octa Core,1.5,2.0,64.0,2275,-1,4.7, 1080 x 1920 ,60,1,1,android,13,2,0
 samsung,Samsung Galaxy M32 Prime Edition (6GB RAM + 128GB),14859,79.0,False,False,False,Helio G80,helio,Octa Core,2,6.0,128.0,6000,15,6.4, 1080 x 2400 ,90,4,1,android,64,20,1 TB
 tecno,Tecno Camon 19 Pro Mondrian Edition,17999,84.0,False,True,False,Helio G96,helio,Octa Core,2.05,8.0,128.0,5000,33,6.8, 1080 x 2460 ,120,3,1,android,64,32,512 GB
 poco,Poco F5,34990,85.0,True,True,False,Snapdragon 8+ Gen1,snapdragon,Octa Core,3.2,8.0,128.0,4700,67,6.7, 1080 x 2400 ,120,3,1,android,64,32,0
@@ -434,7 +434,7 @@ blu,BLU F91 5G,14990,85.0,True,True,False,Dimensity  810 5G,dimensity,Octa Core,
 oppo,OPPO A16e,8999,65.0,False,False,False,Helio P22,helio,Octa Core,2,3.0,32.0,4230,-1,6.52, 720 x 1600 ,60,1,1,android,13,5,1 TB
 motorola,Motorola Moto E32,8999,71.0,False,False,False,Helio G37,helio,Octa Core,2.3,4.0,64.0,5000,10,6.5, 720 x 1600 ,90,2,1,android,50,8,1 TB
 xiaomi,Xiaomi Redmi Note 11S (8GB RAM + 128GB),15824,84.0,False,False,True,Helio  G96,helio,Octa Core,2.05,8.0,128.0,5000,33,6.43, 1080 x 2400 ,90,4,1,android,108,16,512 GB
-apple,Apple iPhone SE 3 2022,43900,,True,True,False,Bionic  A15,bionic,Hexa Core,3.22,64.0,,,-1,4.7, 750 x 1334 ,60,1,1,ios,12,7,0
+apple,Apple iPhone SE 3 2022,43900,,True,True,False,Bionic  A15,bionic,Hexa Core,3.22,64.0,,0,-1,4.7, 750 x 1334 ,60,1,1,ios,12,7,0
 samsung,Samsung Galaxy A52 (8GB RAM + 128GB),22494,86.0,False,False,False,Snapdragon  720G,snapdragon,Octa Core,2.3,8.0,128.0,4500,25,6.5, 1080 x 2400 ,90,4,1,android,64,32,1 TB
 poco,Poco X3 Pro,19650,82.0,False,False,True,Snapdragon 860,snapdragon,Octa Core,2.96,6.0,128.0,5160,33,6.67, 1080 x 2400 ,120,4,1,android,48,20,Memory Card (Hybrid)
 xiaomi,Xiaomi Redmi 9A,6999,61.0,False,False,False,Helio G25,helio,Octa Core,2,2.0,32.0,5000,-1,6.53, 720 x 1600 ,60,1,1,android,13,5,512 GB
@@ -443,7 +443,7 @@ motorola,Motorola Moto G13,15999,75.0,False,True,False,Helio G85,helio,Octa Core
 asus,Asus ROG Phone 6 Batman Edition,72999,88.0,True,True,False,Dimensity 9000 Plus,dimensity,Octa Core,3.2,16.0,256.0,6000,65,6.78, 1080 x 2448 ,165,3,1,android,50,12,0
 xiaomi,Xiaomi Redmi Note 12 Pro Plus (6GB RAM + 128GB),26999,84.0,True,False,True,Dimensity 1080,dimensity,Octa Core,2.6,6.0,128.0,4980,120,6.67, 1080 x 2400 ,120,3,1,android,200,16,0
 infinix,Infinix Smart 6 HD,6999,,False,False,False,Helio A22,helio,Quad Core,2,2.0,32.0,5000,-1,6.6, 720 x 1600 ,60,2,1,android,8,5,512 GB
-apple,Apple iPhone 15 Pro,130990,75.0,True,True,False,Bionic  A16,bionic,,,8.0,128.0,,-1,6.06, 1170 x 2532 ,120,3,1,ios,50,12,0
+apple,Apple iPhone 15 Pro,130990,75.0,True,True,False,Bionic  A16,bionic,,,8.0,128.0,0,-1,6.06, 1170 x 2532 ,120,3,1,ios,50,12,0
 realme,Realme C35 (4GB RAM + 128GB),12787,71.0,False,False,False,Tiger  T616,tiger,Octa Core,1.8,4.0,128.0,5000,18,6.6, 1080 x 2408 ,90,3,1,android,50,8,1 TB
 infinix,Infinix Hot 12,9999,72.0,False,False,False,Helio G37,helio,Octa Core,2.3,4.0,64.0,6000,18,6.82, 720 x 1640 ,90,3,1,android,50,8,512 GB
 vivo,Vivo X80 5G,54999,86.0,True,False,False,Dimensity  9000,dimensity,Octa Core,3.05,8.0,128.0,4500,80,6.78, 1080 x 2400 ,120,3,1,android,50,32,0
@@ -457,7 +457,7 @@ iqoo,iQOO 9 SE 5G (12GB RAM + 256GB),34949,85.0,True,True,False,Snapdragon  888 
 tecno,Tecno Spark 8 Pro,8799,72.0,False,False,False,Helio G85 ,helio,Octa Core,2,4.0,64.0,5000,33,6.8, 1080 x 2460 ,60,3,1,android,48,8,Not Specified
 xiaomi,Xiaomi Redmi 10 Prime,12390,74.0,False,False,True,Helio G88,helio,Octa Core,2,4.0,64.0,6000,18,6.5, 1080 x 2400 ,90,4,1,android,50,8,512 GB
 samsung,Samsung Galaxy F22,11499,73.0,False,False,False,Helio G80,helio,Octa Core,2,4.0,64.0,6000,-1,6.4, 720 x 1600 ,90,4,1,android,48,13,1 TB
-xiaomi,Xiaomi Mi Mix Alpha,199990,,True,False,False,Snapdragon 855+,snapdragon,Octa Core,2.96,12.0,512.0,4050,40,7.92, 2088 x 2250 ,60,3,Missing,android,108,,0
+xiaomi,Xiaomi Mi Mix Alpha,199990,,True,False,False,Snapdragon 855+,snapdragon,Octa Core,2.96,12.0,512.0,4050,40,7.92, 2088 x 2250 ,60,3,0,android,108,0,0
 oppo,OPPO Reno 10 Pro,42990,86.0,True,True,False,Dimensity 9000,dimensity,Octa Core,3.05,16.0,256.0,5000,120,6.73, 1080 x 2412 ,120,2,1,android,50,32,0
 nubia,Nubia Z50,34999,82.0,True,True,False,Snapdragon  8 Gen2,snapdragon,Octa Core,3.2,8.0,128.0,5000,80,6.67, 1080 x 2400 ,144,3,1,android,64,16,0
 samsung,Samsung Galaxy F13 (4GB RAM + 128GB),11999,75.0,False,True,False,Exynos 850,exynos,Octa Core,2,4.0,128.0,6000,15,6.6, 2408 x 1080 ,60,3,1,android,50,8,1 TB
@@ -475,7 +475,7 @@ vivo,Vivo Y25,7499,,False,False,False,Helio MT6580,helio,Quad Core,1.3,1.0,16.0,
 lyf,Lyf Earth 1,3990,60.0,False,False,False,Snapdragon 615,snapdragon,Octa Core,1.5,3.0,32.0,3500,-1,5.5, 1080 x 1920 ,60,2,1,android,13,5,64 GB
 motorola,Motorola Moto E13,10499,65.0,False,False,False,Tiger T606,tiger,Octa Core,2,2.0,64.0,5000,10,6.5, 720 x 1600 ,60,1,1,android,13,5,1 TB
 tecno,Tecno Pop 6 Pro,6299,,False,False,False,Helio A22,helio,Quad Core,2,2.0,32.0,5000,-1,6.56, 720 x 1600 ,60,2,1,android,8,5,1 TB
-itel,Itel A24 Pro,5990,,False,False,False,Unisoc  SC9832E,unisoc,Quad Core,1.4,2.0,32.0,3020,-1,5, 854 x 480 ,60,1,1,android,2,0.3,Not Specified
+itel,Itel A24 Pro,5990,,False,False,False,Unisoc  SC9832E,unisoc,Quad Core,1.4,2.0,32.0,3020,-1,5, 854 x 480 ,60,1,1,android,2,0,Not Specified
 vivo,Vivo X Fold Plus,113990,,True,True,False,Snapdragon 8+ Gen1,snapdragon,Octa Core,3.2,12.0,256.0,4730,80,8.03, 1916 x 2160 ,120,4,2,Memory card not supported,50,16,0
 huawei,Huawei Mate 50 RS Porsche Design,239999,81.0,False,True,True,Snapdragon 8+ Gen1,snapdragon,Octa Core,3.2,12.0,512.0,4700,66,6.74, 1212 x 2616 ,120,3,1,Hongmeng OS v3.0,50,13,256 GB
 samsung,Samsung Galaxy F63,21999,84.0,True,True,False,Dimensity 900,dimensity,Octa Core,2,6.0,128.0,7000,33,6.7, 1080 x 2400 ,60,4,1,android,64,32,1 TB
@@ -499,7 +499,7 @@ realme,Realme C31,8299,62.0,False,False,False,Tiger T612,tiger,Octa Core,1.82,3.
 motorola,Motorola Moto G31 (6GB RAM+ 128GB),11999,78.0,False,False,False,Helio  G85,helio,Octa Core,2,6.0,128.0,5000,20,6.47, 1080 x 2400 ,60,3,1,android,50,13,1 TB
 samsung,Samsung Galaxy Z Flip 4 5G,89999,88.0,True,True,False,Snapdragon  8+ Gen1,snapdragon,Octa Core,3.2,8.0,128.0,3700,25,6.7, 1080 x 2640 ,120,2,1,Memory card not supported,12,10,0
 oneplus,OnePlus 6 (8GB RAM + 128GB),27999,77.0,False,True,False,Snapdragon 845,snapdragon,Octa Core,2.8,8.0,128.0,3300,-1,6.28, 1080 x 2280 ,60,2,1,android,20,16,0
-google,Google Pixel 2 XL,15990,69.0,False,True,False,Snapdragon 835,snapdragon,Octa Core,2.35,4.0,128.0,3520,0,6, 1440 x 2880 ,60,1,1,android,12.2,8,0
+google,Google Pixel 2 XL,15990,69.0,False,True,False,Snapdragon 835,snapdragon,Octa Core,2.35,4.0,128.0,3520,0,6, 1440 x 2880 ,60,1,1,android,12,8,0
 xiaomi,Xiaomi Redmi A1 Plus,7289,60.0,False,False,False,Helio A22,helio,Quad Core,2,2.0,32.0,5000,10,6.52, 720 x 1600 ,60,2,1,android,8,5,512 GB
 honor,Honor 70 5G (8GB RAM + 256GB),30990,86.0,True,True,False,Snapdragon  778G Plus,snapdragon,Octa Core,2.5,8.0,256.0,4800,66,6.67, 1080 x 2400 ,120,3,1,android,54,32,0
 realme,Realme Narzo 50 (6GB RAM + 128GB),15499,77.0,False,False,False,Helio G96,helio,Octa Core,2,6.0,128.0,5000,33,6.6, 1080 x 2412 ,120,3,1,android,50,16,256 GB
@@ -526,7 +526,7 @@ samsung,Samsung Galaxy F14,14990,67.0,False,True,False,,,Octa Core,,4.0,64.0,500
 vivo,Vivo V20,23269,85.0,False,False,False,Snapdragon  720G ,snapdragon,Octa Core,2.3,8.0,128.0,4000,33,6.44, 1080 x 2400 ,60,3,1,android,64,44,1 TB
 xiaomi,Xiaomi Redmi Note 9 Pro,13999,75.0,False,False,True,Snapdragon 720G,snapdragon,Octa Core,2.3,4.0,64.0,5020,18,6.67, 1080 x 2400 ,60,4,1,android,48,16,512 GB
 oneplus,OnePlus 10R Prime Edition,35389,85.0,True,True,False,Dimensity 8100 Max,dimensity,Octa Core,2.85,8.0,128.0,5000,80,6.7, 1080 x 2412 ,120,3,1,android,50,16,0
-google,Google Pixel 6 Pro (12GB RAM + 256GB),79700,,True,True,False,Google  Tensor,google,Octa Core,2.8,12.0,256.0,5003,30,6.71, 1440 x 3120 ,120,3,1,android,50,11.1,0
+google,Google Pixel 6 Pro (12GB RAM + 256GB),79700,,True,True,False,Google  Tensor,google,Octa Core,2.8,12.0,256.0,5003,30,6.71, 1440 x 3120 ,120,3,1,android,50,11,0
 nokia,Nokia C31,9499,62.0,False,False,False,Unisoc  SC9863A,unisoc,Octa Core,1.6,3.0,32.0,5050,10,6.74, 720 x 1600 ,60,3,1,android,13,5,256 GB
 infinix,Infinix Hot 12 Pro (8GB RAM+ 128GB),12340,76.0,False,False,False,Tiger T616,tiger,Octa Core,2,8.0,128.0,5000,18,6.6, 720 x 1612 ,90,2,1,android,50,8,256 GB
 poco,Poco M5,10799,74.0,False,False,True,Helio G99,helio,Octa Core,2.2,4.0,64.0,5000,18,6.58, 1080 x 2400 ,90,3,1,android,50,8,512 GB
@@ -598,7 +598,7 @@ apple,Apple iPhone 7s,52990,,False,False,False,Fusion APL1024,fusion,Quad Core,2
 sony,Sony Xperia Ace IV,19990,80.0,False,True,False,Snapdragon 4 Gen 1,snapdragon,Octa Core,2,8.0,128.0,5000,33,6.5, 1080 x 2400 ,120,2,1,android,50,16,1 TB
 samsung,Samsung Galaxy A04e (4GB RAM + 128GB),11499,69.0,False,False,False,Helio P35,helio,Octa Core,2.3,4.0,128.0,5000,-1,6.5, 720 x 1600 ,60,2,1,android,13,5,1 TB
 xiaomi,Xiaomi Redmi Note 12 4G,13999,75.0,False,False,True,Helio G99,helio,Octa Core,2.2,4.0,64.0,5000,33,6.67, 1080 x 2400 ,120,3,1,android,48,13,1 TB
-oukitel,Oukitel WP21,22990,82.0,False,False,False,Helio G99,helio,Octa Core,2.2,12.0,256.0,9800,66,6.78, 1080 x 2400 ,120,3,1,Memory card not supported,64,Main,0
+oukitel,Oukitel WP21,22990,82.0,False,False,False,Helio G99,helio,Octa Core,2.2,12.0,256.0,9800,66,6.78, 1080 x 2400 ,120,3,1,Memory card not supported,64,20,0
 vivo,Vivo V28,28990,84.0,True,False,False,Snapdragon 6 Gen 1,snapdragon,Octa Core,2.2,8.0,256.0,5000,80,6.7, 1080 x 2400 ,120,3,1,android,108,32,Not Specified
 poco,Poco F4 5G (8GB RAM + 128GB),27999,85.0,True,True,False,Snapdragon  870,snapdragon,Octa Core,3.2,8.0,128.0,4500,67,6.67, 1080 x 2400 ,120,3,1,android,64,20,0
 xiaomi,Xiaomi Redmi Note 11T Pro 5G,19990,82.0,True,True,True,Dimensity  8100,dimensity,Octa Core,2.85,6.0,128.0,5080,67,6.6, 1080 x 2460 ,144,3,1,android,64,16,1 TB
@@ -612,8 +612,8 @@ poco,POCO M3 Pro 5G (6GB RAM + 128GB),14799,79.0,True,False,True,Dimensity 700 5
 realme,Realme C21Y,6999,62.0,False,False,False,Unisoc T610,unisoc,Octa Core,1.8,3.0,32.0,5000,-1,6.5, 720 x 1600 ,60,3,1,android,13,5,256 GB
 oppo,OPPO A16,11999,69.0,False,False,False,Helio G35,helio,Octa Core,2.3,4.0,64.0,5000,-1,6.52, 720 x 1600 ,60,3,1,android,13,8,Not Specified
 vivo,Vivo V21 5G,23994,85.0,True,False,False,Dimensity 800U,dimensity,Octa Core,2.4,8.0,128.0,4000,33,6.44, 1080 x 2400 ,90,3,1,android,64,44,Memory Card (Hybrid)
-nokia,Nokia 225 4G,3589,,False,False,False,Unisoc T117,unisoc,,,64.0,128.0,1150,-1,2.4, 240 x 320 ,60,1,Missing,RTOS (Series 30+),0.3,,32 GB
-apple,Apple iPhone 12 Pro (512GB),139900,80.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,6.0,512.0,,-1,6.1, 1170 x 2532 ,60,3,1,ios,12,12,0
+nokia,Nokia 225 4G,3589,,False,False,False,Unisoc T117,unisoc,,,64.0,128.0,1150,-1,2.4, 240 x 320 ,60,1,0,RTOS (Series 30+),0,0,32 GB
+apple,Apple iPhone 12 Pro (512GB),139900,80.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,6.0,512.0,0,-1,6.1, 1170 x 2532 ,60,3,1,ios,12,12,0
 sony,Sony Xperia 1 II,69999,89.0,True,True,False,Snapdragon  865 ,snapdragon,Octa Core,2.84,8.0,256.0,4000,21,6.5, 1644 x 3840 ,60,4,1,android,12,8,Memory Card (Hybrid)
 motorola,Motorola Edge Plus,57999,89.0,True,True,False,Snapdragon  865 ,snapdragon,Octa Core,2.84,12.0,256.0,5000,18,6.7, 1080 x 2340 ,90,3,1,android,108,25,0
 samsung,Samsung Galaxy Note 20,86000,87.0,False,True,False,Exynos  990,exynos,Octa Core,2.73,8.0,256.0,4300,25,6.7, 1080 x 2400 ,60,3,1,android,64,10,0
@@ -704,7 +704,7 @@ motorola,Motorola Moto Edge 30 Neo,31990,84.0,True,True,False,Snapdragon 695,sna
 xiaomi,Xiaomi 12T,48990,87.0,True,True,True,Dimensity 8100 Ultra,dimensity,Octa Core,2.85,8.0,128.0,5000,120,6.67, 1220 x 2712 ,120,3,1,android,108,20,0
 huawei,Huawei Mate 50 Pro 5G,99990,85.0,True,True,False,Kirin 9000E,kirin,Octa Core,3.13,8.0,256.0,4500,66,6.76, 1440 x 3200 ,120,3,1,Hongmeng OS v4.0,64,13,0
 realme,Realme C32,9499,65.0,False,False,False,Tiger T612,tiger,Octa Core,1.82,4.0,64.0,5000,-1,6.52, 720 x 1600 ,60,3,1,android,13,5,1 TB
-huawei,Huawei Mate Xs 2,162990,89.0,False,True,True,Snapdragon 888,snapdragon,Octa Core,2.84,8.0,512.0,4600,66,7.8, 2200 x 2480 ,120,3,1,Memory card not supported,50,10.7,0
+huawei,Huawei Mate Xs 2,162990,89.0,False,True,True,Snapdragon 888,snapdragon,Octa Core,2.84,8.0,512.0,4600,66,7.8, 2200 x 2480 ,120,3,1,Memory card not supported,50,11,0
 iqoo,iQOO Z7 Pro 5G,24999,80.0,True,False,False,Snapdragon  7 Gen1,snapdragon,Octa Core,2.36,6.0,128.0,5000,67,6.62, 1080 x 2412 ,144,3,1,android,50,16,1 TB
 apple,Apple iPhone 15,82990,72.0,False,True,False,Bionic  A16,bionic,,,6.0,128.0,3285,0,6.06, 1170 x 2532 ,60,2,1,ios,50,13,0
 infinix,Infinix Note 11S (8GB RAM + 128GB),15999,79.0,False,False,False,Helio G96,helio,Octa Core,2.05,8.0,128.0,5000,33,6.95, 1080 x 2460 ,120,3,1,android,50,16,2 TB
@@ -737,10 +737,10 @@ ikall,iKall Z19,7999,61.0,False,False,False,,,Quad Core,1.6,4.0,32.0,5000,-1,6.5
 xiaomi,Xiaomi Redmi K60 Gaming Edition,54990,86.0,True,True,True,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,8.0,128.0,5000,67,6.73, 1440 x 3200 ,120,3,1,android,50,20,0
 vivo,Vivo S17 Pro,49990,77.0,True,True,False,Dimensity 9200,dimensity,Octa Core,,12.0,256.0,5000,120,6.67, 1080 x 2400 ,120,3,1,android,50,32,0
 honor,Honor 80 Pro Plus,54990,,True,True,False,Snapdragon 8 Gen1 ,snapdragon,Octa Core,3,12.0,256.0,4500,100,6.78, 1200 x 2652 ,120,3,1,android,200,50,0
-apple,Apple iPhone SE 4,49990,60.0,True,True,False,Bionic  A15,bionic,Hexa Core,3.22,64.0,,,-1,6.1, 750 x 1580 ,60,1,1,ios,12,10.8,0
+apple,Apple iPhone SE 4,49990,60.0,True,True,False,Bionic  A15,bionic,Hexa Core,3.22,64.0,,0,-1,6.1, 750 x 1580 ,60,1,1,ios,12,11,0
 tecno,Tecno Pova Neo 5G,15499,71.0,False,False,False,Dimensity 810 5G,dimensity,Octa Core,2.4,4.0,128.0,6000,18,6.8, 1080 x 2400 ,120,2,1,android,50,8,1 TB
 apple,Apple iPhone 14 Pro Max (512GB),169900,78.0,True,True,False,Bionic  A16,bionic,Hexa Core,,6.0,512.0,4323,0,6.7, 1290 x 2796 ,120,3,1,ios,48,12,0
-google,Google Pixel 8,53990,75.0,True,True,False,Google Tensor 3,google,Octa Core,,8.0,128.0,4830,67,6.6, 1080 x 2400 ,120,2,1,android,50,10.1,0
+google,Google Pixel 8,53990,75.0,True,True,False,Google Tensor 3,google,Octa Core,,8.0,128.0,4830,67,6.6, 1080 x 2400 ,120,2,1,android,50,10,0
 vivo,Vivo T2x 5G,18990,80.0,True,False,False,Dimensity 1300,dimensity,Octa Core,3,8.0,128.0,6000,44,6.58, 1080 x 2408 ,120,2,1,android,50,16,0
 motorola,Motorola Moto G52 5G,16999,76.0,True,True,False,Snapdragon 695,snapdragon,Octa Core,2.2,4.0,64.0,5000,33,6.6, 2460 x 1080 ,90,3,1,android,50,16,Memory Card (Hybrid)
 motorola,Motorola Edge 40 5G,34999,86.0,True,True,False,Snapdragon 7 Gen1,snapdragon,Octa Core,2.36,8.0,128.0,4200,67,6.5, 1080 x 2412 ,144,3,1,android,50,32,0
@@ -784,7 +784,7 @@ samsung,Samsung Galaxy S9 Plus (128GB),34999,78.0,False,True,False,Exynos 9810,e
 realme,Realme GT Neo 4T,29999,80.0,True,False,False,Snapdragon 8 Gen1,snapdragon,Octa Core,3,8.0,128.0,5000,120,6.73, 1080 x 2400 ,144,3,1,android,50,16,0
 vivo,Vivo Y53t,11999,67.0,True,False,False,Dimensity 700,dimensity,Octa Core,2,4.0,128.0,6000,15,6.51, 720 x 1600 ,60,2,1,android,13,5,0
 samsung,Samsung Galaxy A04 (4GB RAM + 128GB),12999,72.0,False,False,False,Helio P35,helio,Octa Core,2.3,4.0,128.0,5000,0,6.5, 720 x 1600 ,60,2,1,android,50,5,1 TB
-leitz,Leitz Phone 2,124990,89.0,True,True,False,Snapdragon  8 Gen1,snapdragon,Octa Core,3,12.0,256.0,5000,0,6.6, 1260 x 2730 ,240,2,1,android,47.2,12.6,1 TB
+leitz,Leitz Phone 2,124990,89.0,True,True,False,Snapdragon  8 Gen1,snapdragon,Octa Core,3,12.0,256.0,5000,0,6.6, 1260 x 2730 ,240,2,1,android,47,13,1 TB
 xiaomi,Xiaomi Redmi K60i,28999,85.0,True,False,True,Dimensity  8200,dimensity,Octa Core,3.1,8.0,128.0,5080,120,6.67, 1080 x 2460 ,120,3,1,android,50,32,0
 infinix,Infinix Hot 20S,12999,77.0,False,False,False,Helio G96,helio,Octa Core,2.05,8.0,128.0,5000,18,6.78, 1080 x 2460 ,60,2,1,android,50,8,Not Specified
 realme,Realme GT Neo 3T (8GB RAM + 256GB),28499,82.0,True,False,False,Snapdragon 870,snapdragon,Octa Core,3.2,8.0,256.0,5000,80,6.62, 1080 x 2400 ,120,3,1,android,64,16,0
@@ -824,7 +824,7 @@ xiaomi,Xiaomi Mi 11X Pro,30990,85.0,True,False,True,Snapdragon 888,snapdragon,Oc
 lenovo,Lenovo Legion Pro 2,59999,89.0,True,True,False,Snapdragon  888,snapdragon,Octa Core,2.84,16.0,512.0,5000,120,6.5, 1080 x 2400 ,144,2,1,android,64,20,0
 samsung,Samsung Galaxy M62,23999,83.0,False,True,False,Exynos 9825,exynos,Octa Core,2.73,6.0,128.0,7000,0,6.71, 1080 x 2400 ,60,4,1,android,64,32,1 TB
 realme,Realme Q2i,9999,69.0,True,False,False,Dimensity 720,dimensity,Octa Core,2,4.0,128.0,5000,18,6.5, 720 x 1600 ,60,3,1,android,13,8,0
-apple,Apple iPhone 12 Pro (256GB),119900,80.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,6.0,256.0,6.1,0,12,,60,1,Missing,ios,iOS,,0
+apple,Apple iPhone 12 Pro (256GB),119900,80.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,6.0,256.0,6,0,12,,60,1,0,ios,12,0,0
 xiaomi,Xiaomi Redmi 9i (4GB RAM + 128GB),9299,67.0,False,False,False,Helio G25,helio,Octa Core,2,4.0,128.0,5000,10,6.53, 720 x 1600 ,60,1,1,android,13,5,512 GB
 realme,Realme 6 (6GB RAM + 64GB),12989,77.0,False,False,False,Helio   G90T ,helio,Octa Core,2.05,6.0,64.0,4300,30,6.5, 1080 x 2400 ,90,4,1,android,64,16,256 GB
 samsung,Samsung Galaxy A01 Core,4999,,False,False,False,Mediatek MT6739,mediatek,Quad Core,1.5,1.0,16.0,3000,-1,5.3, 720 x 1480 ,60,1,1,android,8,5,Not Specified
@@ -838,7 +838,7 @@ vivo,Vivo U3 (6GB RAM + 64GB),11990,74.0,False,False,False,Snapdragon  675,snapd
 xiaomi,Xiaomi Redmi Note 9,11989,75.0,False,False,True,Helio G85,helio,Octa Core,2,4.0,64.0,5020,22,6.53, 1080 x 2340 ,60,4,1,android,48,13,512 GB
 xiaomi,Xiaomi Redmi 8 (4GB RAM + 64GB),11490,66.0,False,False,True,Snapdragon 439,snapdragon,Octa Core,2,4.0,64.0,5000,18,6.22, 720 x 1520 ,60,2,1,android,12,8,512 GB
 motorola,Motorola One Macro,11490,68.0,False,False,False,Helio P70,helio,Octa Core,2,4.0,64.0,4000,10,6.2, 720 x 1520 ,60,3,1,android,13,8,512 GB
-google,Google Pixel 3a XL,15999,67.0,False,True,False,Qualcomm Snapdragon 670,qualcomm,Octa Core,2,4.0,64.0,3700,18,6, 1080 x 2160 ,60,1,1,android,12.2,8,0
+google,Google Pixel 3a XL,15999,67.0,False,True,False,Qualcomm Snapdragon 670,qualcomm,Octa Core,2,4.0,64.0,3700,18,6, 1080 x 2160 ,60,1,1,android,12,8,0
 samsung,Samsung Galaxy A40,17990,69.0,False,False,False,Samsung Exynos 7885,samsung,Octa Core,2.2,4.0,64.0,3100,15,5.9, 1080 x 2340 ,60,2,1,android,16,25,512 GB
 samsung,Samsung Galaxy S10 5G,78990,86.0,True,True,False,Exynos 9820,exynos,Octa Core,2.7,8.0,256.0,4500,25,6.7, 1440 x 3040 ,60,3,1,android,16,10,512 GB
 huawei,Huawei Honor 9N,10949,66.0,False,False,False,Kirin 659,kirin,Octa Core,2.36,4.0,64.0,3000,-1,5.84, 1080 x 2280 ,60,2,1,android,13,16,256 GB
@@ -880,8 +880,8 @@ oppo,Oppo Reno 5 Pro 5G,38700,84.0,True,False,False,Dimensity 1000+,dimensity,Oc
 oneplus,OnePlus Nord SE,19999,73.0,False,False,False,Snapdragon 665,snapdragon,Octa Core,2,4.0,64.0,4500,65,6.3, 1080 x 2400 ,60,4,1,android,48,13,256 GB
 samsung,Samsung Galaxy M12,10999,72.0,False,False,False,Exynos  850,exynos,Octa Core,2,4.0,64.0,6000,15,6.5, 720 x 1600 ,90,4,1,android,48,8,1 TB
 oneplus,OnePlus Nord N100,16990,68.0,False,False,False,Snapdragon 460,snapdragon,Octa Core,1.8,4.0,64.0,5000,18,6.52, 720 x 1600 ,90,3,1,android,13,8,256 GB
-apple,Apple iPhone 12 Mini (256GB),55999,75.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,256.0,,-1,5.4, 1080 x 2340 ,60,2,1,ios,12,12,0
-apple,Apple iPhone 12 (256GB),67999,76.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,256.0,,-1,6.1, 1170 x 2532 ,60,2,1,ios,12,12,0
+apple,Apple iPhone 12 Mini (256GB),55999,75.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,256.0,0,-1,5.4, 1080 x 2340 ,60,2,1,ios,12,12,0
+apple,Apple iPhone 12 (256GB),67999,76.0,True,True,False,Bionic A14,bionic,Hexa Core,3.1,4.0,256.0,0,-1,6.1, 1170 x 2532 ,60,2,1,ios,12,12,0
 oppo,OPPO A15,9999,66.0,False,False,False,Helio P35,helio,Octa Core,2.3,3.0,32.0,4230,-1,6.52, 720 x 1600 ,60,3,1,android,13,5,256 GB
 xiaomi,Xiaomi Redmi Note 9 Pro (4GB RAM + 128GB),14439,77.0,False,False,True,Snapdragon 720G,snapdragon,Octa Core,2.3,4.0,128.0,5020,18,6.67, 1080 x 2400 ,60,4,1,android,48,16,512 GB
 oppo,Oppo A12,9990,64.0,False,False,False,Helio P35,helio,Octa Core,1.8,3.0,32.0,4230,-1,6.22, 1520 x 720 ,60,2,1,android,13,5,256 GB
@@ -954,7 +954,7 @@ sharp,Sharp Aquos R5G,59990,88.0,False,True,False,Snapdragon 865,snapdragon,Octa
 huawei,Huawei Mate 30 RS Porsche Design,214990,,True,True,True,Kirin  990,kirin,Octa Core,2.86,12.0,512.0,4500,0,6.53, 1176 x 2400 ,60,4,2,android,40,32,256 GB
 samsung,Samsung Galaxy A11,9990,63.0,False,False,False,,,Octa Core,1.8,2.0,32.0,4000,15,6.4, 720 x 1560 ,60,3,1,android,13,8,512 GB
 realme,Realme C2,6999,,False,False,False,Helio P22,helio,Octa Core,2,2.0,16.0,4000,-1,6.1, 1560 x 720 ,60,2,1,android,13,5,256 GB
-huawei,Huawei Mate X,169000,,True,True,True,Kirin  990,kirin,Octa Core,2.86,8.0,512.0,4500,55,8, 2200 x 2480 ,60,4,Missing,Memory card not supported,48,,0
+huawei,Huawei Mate X,169000,,True,True,True,Kirin  990,kirin,Octa Core,2.86,8.0,512.0,4500,55,8, 2200 x 2480 ,60,4,0,Memory card not supported,48,0,0
 samsung,Samsung Galaxy A9 Pro (2019),39990,78.0,False,True,False,Snapdragon 710,snapdragon,Octa Core,2.2,6.0,128.0,3400,0,6.4, 1080 x 2340 ,60,3,1,android,24,24,512 GB
 samsung,Samsung Galaxy A7 (2018),21490,70.0,False,False,False,Exynos 7885,exynos,Octa Core,2.2,4.0,64.0,3300,-1,6, 2220 x 1080 ,60,3,1,android,24,24,512 GB
 vivo,Vivo Y55S,13490,,False,False,False,Snapdragon 425,snapdragon,Quad Core,1.2,3.0,16.0,2730,-1,5.2, 720 x 1280 ,60,1,1,android,13,5,Not Specified
@@ -972,7 +972,7 @@ motorola,Motorola ThinkPhone,49990,89.0,True,True,False,Snapdragon 8+ Gen1,snapd
 xiaomi,Xiaomi Civi 3,32990,86.0,True,True,True,Dimensity 8200,dimensity,Octa Core,3.1,8.0,256.0,5000,80,6.7, 1080 x 2400 ,120,3,2,android,64,32,0
 realme,Realme Narzo 50i Prime (4GB RAM + 64GB),8720,64.0,False,False,False,Tiger T612,tiger,Octa Core,1.82,4.0,64.0,5000,10,6.5, 720 x 1600 ,60,1,1,android,8,5,1 TB
 oppo,Oppo Find X6,69990,89.0,True,True,False,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,8.0,256.0,4700,120,6.73, 1080 x 2400 ,120,3,1,android,50,32,0
-itel,itel A23s,4787,,False,False,False,Spreadtrum  SC9832E,spreadtrum,Quad Core,1.4,2.0,32.0,3020,-1,5, 854 x 480 ,60,1,Missing,android,2,,0
+itel,itel A23s,4787,,False,False,False,Spreadtrum  SC9832E,spreadtrum,Quad Core,1.4,2.0,32.0,3020,-1,5, 854 x 480 ,60,1,0,android,2,0,0
 google,Google Pixel 8 Pro,70990,80.0,True,True,False,Google  Tensor 3,google,Octa Core,,12.0,256.0,5000,67,6.73, 1440 x 3120 ,120,3,1,android,50,12,0
 vivo,Vivo X Fold 2,119990,,True,True,False,Snapdragon 8 Gen2,snapdragon,Octa Core,3.2,12.0,256.0,4800,66,8.03, 1916 x 2160 ,120,3,1,Memory card not supported,50,32,0
 motorola,Motorola Moto Edge S30 Pro,34990,83.0,True,False,False,Snapdragon 8 Gen1,snapdragon,Octa Core,3,8.0,128.0,5000,68,6.67, 1080 x 2460 ,120,3,1,android,64,16,0
